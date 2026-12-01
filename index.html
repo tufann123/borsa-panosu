@@ -404,7 +404,7 @@
       <span id="priceAutoText" style="font-size:11px;color:var(--ink-muted);">BIST fiyatları GitHub Actions ile 22:47 (İstanbul) itibarıyla otomatik güncellendi (30/30 hisse, Claude kullanılmadan). F/K, haberler, KAP ve diğer alanlar son Claude taramasındaki gibidir.</span>
       <span id="fundAutoText" style="font-size:11px;color:var(--ink-muted);">F/K, PD/DD, temettü verimi ve teknik trend GitHub Actions ile 28.11 02:41 (İstanbul) itibarıyla otomatik güncellendi (30/30 hisse, Claude kullanılmadan). "Ucuz/pahalı" etiketi güncel medyan F/K'ya (9.0x) göre yeniden hesaplandı.</span>
       <span id="commodityAutoText" style="font-size:11px;color:var(--ink-muted);">Emtia ve Bitcoin GitHub Actions ile 30.11 23:55 (İstanbul) itibarıyla otomatik güncellendi (Ons Altın, Gümüş, Gram Altın, Brent Petrol, Bitcoin, Claude kullanılmadan).</span>
-      <span id="newsAutoText" style="font-size:11px;color:var(--ink-muted);">Haberler ve KAP bildirimleri GitHub Actions ile 30.11 15:42 (İstanbul) itibarıyla otomatik güncellendi (AA Ekonomi (30 haber), KAP (21 bildirim); 0/30 hisseye özel haber eşleşti; Claude kullanılmadan, özet/yorum içermez, ham başlık ve linklerdir).</span>
+      <span id="newsAutoText" style="font-size:11px;color:var(--ink-muted);">Haberler ve KAP bildirimleri GitHub Actions ile 01.12 08:20 (İstanbul) itibarıyla otomatik güncellendi (AA Ekonomi (30 haber), KAP (21 bildirim); 1/30 hisseye özel haber eşleşti; Claude kullanılmadan, özet/yorum içermez, ham başlık ve linklerdir).</span>
     </div>
     <nav class="tabs" role="tablist" aria-label="Bölümler">
       <button role="tab" aria-selected="true" data-tab="bist"><span class="ic">📈</span>BIST 30</button>
@@ -626,7 +626,7 @@
 (function(){
   var stocks = [
     {t:"AEFES", n:"Anadolu Efes", sector:"Gıda & İçecek", p:14.97, chg:-2.98, pe:11.2, pb:0.6, val:"notr", trend:"dususte", div:1.77, divCount5y:5, news:[]},
-    {t:"AKBNK", n:"Akbank", sector:"Bankacılık", p:59.45, chg:-0.83, pe:4.9, pb:0.9, val:"ucuz", trend:"dususte", div:3.11, divCount5y:5, news:[]},
+    {t:"AKBNK", n:"Akbank", sector:"Bankacılık", p:59.45, chg:-0.83, pe:4.9, pb:0.9, val:"ucuz", trend:"dususte", div:3.11, divCount5y:5, news:[{title:"Akbank Genel Müdürü Gür'den yıl sonu değerlendirmesi", url:"https://www.aa.com.tr/tr/ekonomi/akbank-genel-muduru-gurden-yil-sonu-degerlendirmesi/4143049", src:"Anadolu Ajansı", date:"30 Kasım 2026"}]},
     {t:"ASELS", n:"Aselsan", sector:"Savunma & Teknoloji", p:330.50, chg:-0.45, pe:31.2, pb:4.5, val:"pahali", trend:"dususte", div:0.13, divCount5y:5,
       news:[{title:"ASELSAN \"İleri Dönüşen Bir Gelecek\" koleksiyonuyla COP31'de", url:"https://www.aa.com.tr/tr/ekonomi/aselsan-ileri-donusen-bir-gelecek-koleksiyonuyla-cop31de/4126283", src:"Anadolu Ajansı", date:"16 Kasım 2026"}]},
     {t:"ASTOR", n:"Astor Enerji", sector:"Enerji & Kimya", p:155.00, chg:-3.67, pe:31.9, pb:3.9, val:"pahali", trend:"dususte", div:1.14,
@@ -758,14 +758,14 @@
   }));
 
   var kap = [
-    {c:"KAP", t:"JCR Avrasya Rating", d:"Konya Kağıt'ın uzun vadeli ulusal kredi notunu 'AA- (tr)' olarak teyit etti. Kısa vadeli ulusal notu 'J1+ (tr)', uzun vadeli uluslararası yabancı ve yerel para notları 'BB' olarak korundu. Görünümler durağan.", when:"17 Dakika Önce"},
-    {c:"KAP", t:"QUICK'in uzun vadeli ulusal kredi notu JCR Avrasya tarafından 'A (tr)' olarak teyit edilirken not görünümü 'Pozitif'ten 'Durağan'a çevrildi. Kısa vadeli notu 'J1 (tr)'", d:"uluslararası notları 'BB' olarak teyit edildi.", when:"18 Dakika Önce"},
-    {c:"KAP", t:"TUCLK'nın uzun vadeli kredi notu JCR Avrasya tarafından 'BB-(tr)'den 'CC(tr)'ye indirildi; görünüm 'Durağan'a çevrildi. Şirket", d:"konkordato kapsamında üç aylık geçici mühlet almıştı.", when:"18 Dakika Önce"},
-    {c:"KAP", t:"Beta Enerji ve Teknoloji", d:"30 Kasım 2026'da Ankara'da yeni şube açtı.", when:"42 Dakika Önce"},
-    {c:"KAP", t:"Katılım Emeklilik", d:"11 Eylül 2026 itibarıyla yönettiği fonlar aracılığıyla Albaraka Türk'te %4,31, Smartiks'te %3,23, Mercan Kimya'da %3,21 ve Logo Yazılım'da %3,08 oranında pay sahibi olduğunu açıkladı.", when:"1 Saat Önce"},
-    {c:"KAP", t:"Smart Güneş Enerji", d:"29 Kasım'da İzmir Aliağa tesisinde kimyasal işlem sırasında sınırlı gaz çıkışı yaşandığını açıkladı. Patlama veya yangın meydana gelmediğini belirten şirket, üretim faaliyetlerinin 83 dakika sonra yeniden başladığını duyurdu.", when:"1 Saat Önce"},
-    {c:"KAP", t:"PRZMA", d:"SEKUR ve TUCLK payları 1 Aralık'tan itibaren Yakın İzleme Pazarı'na alınarak çeşitli endekslerden çıkarılacak. Bist 500'de boşalan yerlere KRPLS ve MNDTR dahil edilecek.", when:"1 Saat Önce"},
-    {c:"KAP", t:"Turkcell'in bağlı ortaklığı Lifecell Dijital", d:"30 Kasım 2026'da gerçekleştirilen TFF Süper Lig ve TFF 1. Lig Müsabakaları Yayın Hakları İhalesi'ne katıldı.", when:"1 Saat Önce"}
+    {c:"KAP", t:"Tab Gıda", d:"30 Kasım 2026'da ortalama 172,90 TL fiyattan 20.000 TL nominal değerli TABGD payını geri aldı.", when:"8 Saat Önce"},
+    {c:"KAP", t:"Metgün Enerji", d:"30 Kasım 2026'da 20,06 TL – 20,36 TL fiyat aralığından 463.057 adet payı geri aldı.", when:"8 Saat Önce"},
+    {c:"KAP", t:"Vestel Elektronik", d:"2032 vadeli 40,11 milyon dolar ve 2035 vadeli 447,57 milyon dolar tutarında Eurobond ihracı için 30 Kasım 2026'da SPK onayı aldı. Takas işlemleri 14 Aralık 2026'da tamamlanacak.", when:"9 Saat Önce"},
+    {c:"KAP", t:"Türkiye Garanti Bankası", d:"30 Kasım 2026'da ortalama 139,01 TL fiyattan 1.595.549 TL nominal değerli GARAN payını geri aldı; işlemin toplam bedeli 221,79 milyon TL oldu.", when:"9 Saat Önce"},
+    {c:"KAP", t:"Batıçim'in 2026 yılı ilk dokuz aylık konsolide finansal sonuçlarına göre net satışlar 12", d:"20 milyar TL, ana ortaklık paylarına düşen net zarar ise 1,88 milyar TL oldu.", when:"10 Saat Önce"},
+    {c:"KAP", t:"Kalyon Güneş", d:"30 Kasım 2026'da ortalama 47,98 TL fiyattan 60.532 TL nominal değerli KLYPV payı geri aldı.", when:"10 Saat Önce"},
+    {c:"KAP", t:"Akfen GYO", d:"2026 yılının ilk 10 ayında Euro bazında konsolide kira gelirlerini geçen yılın aynı dönemine kıyasla %10 artırdı.", when:"10 Saat Önce"},
+    {c:"KAP", t:"", d:"Altınkılıç Gıda Finans Direktörü Gökhan Tarıyan'ın görevi 30 Kasım 2026 itibarıyla sona erdi.", when:"11 Saat Önce"}
   
   ];
 
