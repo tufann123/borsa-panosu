@@ -404,7 +404,7 @@
       <span id="priceAutoText" style="font-size:11px;color:var(--ink-muted);">BIST fiyatları GitHub Actions ile 18:28 (İstanbul) itibarıyla otomatik güncellendi (30/30 hisse, Claude kullanılmadan). F/K, haberler, KAP ve diğer alanlar son Claude taramasındaki gibidir.</span>
       <span id="fundAutoText" style="font-size:11px;color:var(--ink-muted);">F/K, PD/DD, temettü verimi ve teknik trend GitHub Actions ile 05.12 01:42 (İstanbul) itibarıyla otomatik güncellendi (30/30 hisse, Claude kullanılmadan). "Ucuz/pahalı" etiketi güncel medyan F/K'ya (8.5x) göre yeniden hesaplandı.</span>
       <span id="commodityAutoText" style="font-size:11px;color:var(--ink-muted);">Emtia ve Bitcoin GitHub Actions ile 07.12 17:49 (İstanbul) itibarıyla otomatik güncellendi (Ons Altın, Gümüş, Gram Altın, Brent Petrol, Bitcoin, Claude kullanılmadan).</span>
-      <span id="newsAutoText" style="font-size:11px;color:var(--ink-muted);">Haberler ve KAP bildirimleri GitHub Actions ile 07.12 08:28 (İstanbul) itibarıyla otomatik güncellendi (AA Ekonomi (30 haber), KAP (21 bildirim); 0/30 hisseye özel haber eşleşti; Claude kullanılmadan, özet/yorum içermez, ham başlık ve linklerdir).</span>
+      <span id="newsAutoText" style="font-size:11px;color:var(--ink-muted);">Haberler ve KAP bildirimleri GitHub Actions ile 07.12 20:59 (İstanbul) itibarıyla otomatik güncellendi (AA Ekonomi (30 haber), KAP (21 bildirim); 1/30 hisseye özel haber eşleşti; Claude kullanılmadan, özet/yorum içermez, ham başlık ve linklerdir).</span>
     </div>
     <nav class="tabs" role="tablist" aria-label="Bölümler">
       <button role="tab" aria-selected="true" data-tab="bist"><span class="ic">📈</span>BIST 30</button>
@@ -628,7 +628,7 @@
     {t:"AEFES", n:"Anadolu Efes", sector:"Gıda & İçecek", p:15.22, chg:0.33, pe:11.1, pb:0.6, val:"pahali", trend:"dususte", div:1.77, divCount5y:5, news:[]},
     {t:"AKBNK", n:"Akbank", sector:"Bankacılık", p:57.95, chg:-2.11, pe:4.7, pb:0.9, val:"ucuz", trend:"dususte", div:3.11, divCount5y:5, news:[{title:"Akbank Genel Müdürü Gür'den yıl sonu değerlendirmesi", url:"https://www.aa.com.tr/tr/ekonomi/akbank-genel-muduru-gurden-yil-sonu-degerlendirmesi/4143049", src:"Anadolu Ajansı", date:"30 Kasım 2026"}]},
     {t:"ASELS", n:"Aselsan", sector:"Savunma & Teknoloji", p:335.75, chg:1.97, pe:31.5, pb:4.6, val:"pahali", trend:"dususte", div:0.13, divCount5y:5,
-      news:[{title:"ASELSAN \"İleri Dönüşen Bir Gelecek\" koleksiyonuyla COP31'de", url:"https://www.aa.com.tr/tr/ekonomi/aselsan-ileri-donusen-bir-gelecek-koleksiyonuyla-cop31de/4126283", src:"Anadolu Ajansı", date:"16 Kasım 2026"}]},
+      news:[{title:"ASELSAN'ın ihracat yaptığı ülke sayısı 100'e ulaştı", url:"https://www.aa.com.tr/tr/ekonomi/aselsanin-ihracat-yaptigi-ulke-sayisi-100e-ulasti/4150228", src:"Anadolu Ajansı", date:"07 Aralık 2026"}]},
     {t:"ASTOR", n:"Astor Enerji", sector:"Enerji & Kimya", p:161.90, chg:1.44, pe:32.1, pb:4.0, val:"pahali", trend:"notr", div:1.14,
       news:[{title:"ASTOR hisselerinde sert düşüş: Astor Enerji %9,83 geriledi", url:"https://www.politikam.com/astor-enerji-astor-hisseleri-neden-dusuyor-16-eylul-2026", src:"Politikam", date:"16 Eylül 2026"}]},
     {t:"BIMAS", n:"BİM Birleşik Mağazalar", sector:"Perakende", p:373.00, chg:1.98, pe:12.9, pb:2.0, val:"pahali", trend:"dususte", div:1.79, divCount5y:7,
@@ -758,14 +758,14 @@
   }));
 
   var kap = [
-    {c:"KAP", t:"Sun Tekstil", d:"4 Aralık'ta ortalama 13,06 TL fiyattan 50.000 adet SUNTK payını geri aldı.", when:"34 Dakika Önce"},
-    {c:"KAP", t:"Aztek Teknoloji", d:"4 Aralık 2026'da ortalama 2,01 TL fiyattan 1.108.053 adet payı geri aldı.", when:"42 Dakika Önce"},
-    {c:"KAP", t:"Ekinciler Demir", d:"4 Aralık'ta ortalama 20,10 TL fiyattan 180.000 adet payı geri aldı.", when:"2 Gün Önce"},
-    {c:"KAP", t:"Kalyon Güneş", d:"4 Aralık'ta ortalama 46,31 TL fiyattan 80.000 TL nominal değerli KLYPV payı geri aldı. Şirketin sahip olduğu payların toplam nominal değeri 5,81 milyon TL'ye, sermayeye oranı ise %1,26'ya ulaştı.", when:"2 Gün Önce"},
-    {c:"KAP", t:"Soho Giyim ve Enerji", d:"4 Aralık'ta 5.014.328 adet SOHOE payını 3,88 TL – 4,13 TL fiyat aralığından sattı.", when:"2 Gün Önce"},
-    {c:"KAP", t:"Derlüks Yatırım Holding", d:"4 Aralık 2026'da geri aldığı 6.590.000 adet payı pay başına 1 TL fiyattan sattı. İşlemde 4.080.149 TL zarar gerçekleşti.", when:"2 Gün Önce"},
-    {c:"KAP", t:"Merko Gida", d:"4 Aralık'ta ortalama 0,81 TL fiyattan 400.000 adet payı geri aldı. Geri alınan payların toplam nominal değeri 5,30 milyon TL'ye ulaştı.", when:"2 Gün Önce"},
-    {c:"KAP", t:"Akiş GYO", d:"pay geri alım bildirimi yayımladı.", when:"2 Gün Önce"}
+    {c:"KAP", t:"Dagi Giyim", d:"7 Aralık 2026'da Borsa İstanbul'da 4,93 TL – 5,10 TL fiyat aralığından 800.000 TL nominal tutarlı pay geri aldı. Şirketin sahip olduğu pay adedi 57.208.058'e ulaştı.", when:"10 Dakika Önce"},
+    {c:"KAP", t:"Ekinciler Demir", d:"7 Aralık'ta ortalama 19,41 TL fiyattan 46.538 adet payı geri aldı.", when:"49 Dakika Önce"},
+    {c:"KAP", t:"Merko Gida", d:"7 Aralık'ta ortalama 0,88 TL fiyattan 500.000 adet payı geri aldı. Geri alınan payların toplam nominal değeri 5,80 milyon TL'ye ulaştı.", when:"51 Dakika Önce"},
+    {c:"KAP", t:"Söke Değirmencilik", d:"7 Aralık 2026 tarihinde pay geri alım işlemi gerçekleştirdi.", when:"58 Dakika Önce"},
+    {c:"KAP", t:"Ulusoy Un", d:"7 Aralık 2026'da 5,05 TL – 5,17 TL fiyat aralığından 675.000 adet payı geri aldı.", when:"1 Saat Önce"},
+    {c:"KAP", t:"Ağaoğlu GYO", d:"pay geri alım bildirimi yayımladı; ancak bildirimde işlem fiyatı, adet veya tutar bilgisi yer almadığından haber oluşturulamadı.", when:"1 Saat Önce"},
+    {c:"KAP", t:"Tab Gıda", d:"7 Aralık 2026'da ortalama 172,43 TL fiyattan 20.000 TL nominal değerli payı geri aldı.", when:"1 Saat Önce"},
+    {c:"KAP", t:"Pegasus", d:"7 Aralık'ta ortalama 145,76 TL fiyattan 40.000 TL nominal değerli payı geri aldı.", when:"1 Saat Önce"}
   
   ];
 
