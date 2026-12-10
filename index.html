@@ -404,7 +404,7 @@
       <span id="priceAutoText" style="font-size:11px;color:var(--ink-muted);">BIST fiyatları GitHub Actions ile 00:52 (İstanbul) itibarıyla otomatik güncellendi (30/30 hisse, Claude kullanılmadan). F/K, haberler, KAP ve diğer alanlar son Claude taramasındaki gibidir.</span>
       <span id="fundAutoText" style="font-size:11px;color:var(--ink-muted);">F/K, PD/DD, temettü verimi ve teknik trend GitHub Actions ile 10.12 08:55 (İstanbul) itibarıyla otomatik güncellendi (30/30 hisse, Claude kullanılmadan). "Ucuz/pahalı" etiketi güncel medyan F/K'ya (8.3x) göre yeniden hesaplandı.</span>
       <span id="commodityAutoText" style="font-size:11px;color:var(--ink-muted);">Emtia ve Bitcoin GitHub Actions ile 10.12 10:25 (İstanbul) itibarıyla otomatik güncellendi (Brent Petrol, Bitcoin, Claude kullanılmadan). Alınamayan: Ons Altın, Gümüş, Gram Altın.</span>
-      <span id="newsAutoText" style="font-size:11px;color:var(--ink-muted);">Haberler ve KAP bildirimleri GitHub Actions ile 10.12 02:48 (İstanbul) itibarıyla otomatik güncellendi (AA Ekonomi (30 haber), KAP (21 bildirim); 0/30 hisseye özel haber eşleşti; Claude kullanılmadan, özet/yorum içermez, ham başlık ve linklerdir).</span>
+      <span id="newsAutoText" style="font-size:11px;color:var(--ink-muted);">Haberler ve KAP bildirimleri GitHub Actions ile 10.12 15:18 (İstanbul) itibarıyla otomatik güncellendi (AA Ekonomi (30 haber), KAP (21 bildirim); 1/30 hisseye özel haber eşleşti; Claude kullanılmadan, özet/yorum içermez, ham başlık ve linklerdir).</span>
     </div>
     <nav class="tabs" role="tablist" aria-label="Bölümler">
       <button role="tab" aria-selected="true" data-tab="bist"><span class="ic">📈</span>BIST 30</button>
@@ -637,7 +637,7 @@
     {t:"EKGYO", n:"Emlak Konut GYO", sector:"Gayrimenkul & İnşaat", p:14.83, chg:-1.13, pe:null, pb:0.3, val:"na", trend:"dususte", div:2.79, divCount5y:5, news:[]},
     {t:"ENKAI", n:"Enka İnşaat", sector:"Gayrimenkul & İnşaat", p:78.15, chg:1.30, pe:11.6, pb:1.1, val:"pahali", trend:"dususte", div:3.28, divCount5y:11, news:[]},
     {t:"EREGL", n:"Ereğli Demir Çelik", sector:"Sanayi, Metal & Madencilik", p:30.88, chg:3.90, pe:23.0, pb:0.6, val:"pahali", trend:"dususte", div:1.34, divCount5y:5, news:[{title:"Erdemir, yeşil dönüşümle stratejik bir fırsat yakalamaya hazırlanıyor", url:"https://www.aa.com.tr/tr/ekonomi/erdemir-yesil-donusumle-stratejik-bir-firsat-yakalamaya-hazirlaniyor/4126563", src:"Anadolu Ajansı", date:"16 Kasım 2026"}]},
-    {t:"FROTO", n:"Ford Otosan", sector:"Otomotiv", p:63.30, chg:-0.94, pe:6.9, pb:1.1, val:"notr", trend:"dususte", div:7.91, divCount5y:8, news:[]},
+    {t:"FROTO", n:"Ford Otosan", sector:"Otomotiv", p:63.30, chg:-0.94, pe:6.9, pb:1.1, val:"notr", trend:"dususte", div:7.91, divCount5y:8, news:[{title:"Ford Otosan, Made in EU düzenlemesine karşı en kötü senaryoya göre hazırlığını yapıyor", url:"https://www.aa.com.tr/tr/ekonomi/ford-otosan-made-in-eu-duzenlemesine-karsi-en-kotu-senaryoya-gore-hazirligini-yapiyor/4153899", src:"Anadolu Ajansı", date:"10 Aralık 2026"}]},
     {t:"GARAN", n:"Garanti BBVA", sector:"Bankacılık", p:136.30, chg:-0.44, pe:4.6, pb:1.1, val:"ucuz", trend:"notr", div:3.88, divCount5y:5,
       news:[{title:"Garanti Bankası'ndan (GARAN) 449 milyon liralık satış", url:"https://www.finansopia.com/kap-bildirimleri/garanti-bankasindan-garan-449-milyon-liralik-satis/", src:"Finansopia", date:"15 Eylül 2026"}]},
     {t:"GUBRF", n:"Gübre Fabrikaları", sector:"Enerji & Kimya", p:282.00, chg:1.99, pe:10.7, pb:2.2, val:"notr", trend:"dususte", div:null,
@@ -758,14 +758,14 @@
   }));
 
   var kap = [
-    {c:"KAP", t:"Global Yatırım Holding", d:"9 Aralık 2026'da ortalama 13,89 TL fiyattan 550.000 adet payı geri aldı.", when:"1 Saat Önce"},
-    {c:"KAP", t:"TOASO", d:"Stellantis Grubu ile ticari koşulları yeniden yapılandırdı. Bu kapsamda 2027-2030 yılları arasında 500 milyon Avro ödenecek. 2028 vergi öncesi kar marjı beklentisi %6-%8'e yükseltildi.", when:"4 Saat Önce"},
-    {c:"KAP", t:"TOASO", d:"Stellantis ile sözleşmeyi tadil etti; 2027'den itibaren 4 yılda 500 milyon Euro ödenecek. 2028 vergi öncesi kar marjı beklentisi %6-%8'e yükseltildi.", when:"4 Saat Önce"},
-    {c:"KAP", t:"Tofaş", d:"Stellantis Europe ile iki SUV modeli için üretim sözleşmesi imzaladı. 2027-2036 yılları arasında 1 milyon adet araç üretilmesi hedefleniyor; toplam yatırım 670 milyon Avro olarak öngörülüyor.", when:"4 Saat Önce"},
-    {c:"KAP", t:"Ağaoğlu GYO", d:"pay geri alım bildirimi yayımladı.", when:"5 Saat Önce"},
-    {c:"KAP", t:"Smart Güneş Enerji'nin 250 milyon TL nominal değerli finansman bononun 2. kupon ödemesi", d:"dönemsel %10,9595 faiz oranıyla 10 Aralık 2026'da gerçekleştirilecek.", when:"5 Saat Önce"},
-    {c:"KAP", t:"Ekim Turizm", d:"9 Aralık 2026'da ortalama 14,00 TL fiyattan 158.669 adet payı geri aldı.", when:"5 Saat Önce"},
-    {c:"KAP", t:"Merko Gida", d:"9 Aralık'ta pay başına 0,80 TL fiyattan 100.000 adet payı geri aldı. Geri alınan payların nominal değeri 6,30 milyon TL'ye ulaşırken sermayeye oranı %0,74 oldu.", when:"5 Saat Önce"}
+    {c:"KAP", t:"IC İçtaş İnşaat", d:"9 Aralık 2026'da IC Enterra Yenilenebilir Enerji paylarından ortalama 4,52 TL fiyattan 686.933 nominal tutarlı alış yaptı. İşlem sonrası IC İçtaş'ın şirketteki pay oranı %8,77'ye yükseldi.", when:"14 Dakika Önce"},
+    {c:"KAP", t:"Deva Holding'in 500 milyon TL nominal değerli tahvilinin 4. kupon ödemesi", d:"dönemsel %9,8999 faiz oranıyla 49,5 milyon TL olarak 10 Aralık 2026'da gerçekleştirildi.", when:"30 Dakika Önce"},
+    {c:"KAP", t:"Reeder Teknoloji", d:"phablet segmentine yönelik reeder W1 Unfold ürün ailesini geliştiriyor. Üç yıllık hedeflere göre toplam 235.000 adet satış, 1,96 milyar TL net satış ve 851 milyon TL brüt kâr öngörülüyor.", when:"44 Dakika Önce"},
+    {c:"KAP", t:"Akbank'ın 10 Aralık 2026 vadeli", d:"60 milyon USD nominal değerli tahvilinin itfası gerçekleştirildi.", when:"46 Dakika Önce"},
+    {c:"KAP", t:"Egeyapi GYO", d:"İzmir'deki Kekliktepe projesindeki tüm villa ve teknik alanlara Yapı Kullanma İzin Belgesi aldı.", when:"54 Dakika Önce"},
+    {c:"KAP", t:"Smart Güneş'in 250 milyon TL nominal değerli finansman bonosunun anapara ve kupon ödemesi bugün gerçekleştirildi. İkinci kupon ödemesi dönemsel %10", d:"9595 faiz oranıyla 27,40 milyon TL olarak yapıldı.", when:"1 Saat Önce"},
+    {c:"KAP", t:"Bahadir Kimya", d:"azami 1.000.000 adet pay ve 200 milyon TL fon tutarıyla 1 yıl süreli pay geri alım programı başlattı.", when:"2 Saat Önce"},
+    {c:"KAP", t:"Zorlu Enerji'nin 143", d:"88 milyon TL nominal değerli tahvilinin 4. kupon ödemesi, dönemsel %12,3507 faiz oranıyla 17,77 milyon TL olarak bugün gerçekleştirildi. 143,88 milyon TL'lik anapara ödemesi de bugün yapıldı.", when:"2 Saat Önce"}
   
   ];
 
