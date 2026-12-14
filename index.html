@@ -404,7 +404,7 @@
       <span id="priceAutoText" style="font-size:11px;color:var(--ink-muted);">BIST fiyatları GitHub Actions ile 02:59 (İstanbul) itibarıyla otomatik güncellendi (30/30 hisse, Claude kullanılmadan). F/K, haberler, KAP ve diğer alanlar son Claude taramasındaki gibidir.</span>
       <span id="fundAutoText" style="font-size:11px;color:var(--ink-muted);">F/K, PD/DD, temettü verimi ve teknik trend GitHub Actions ile 12.12 10:50 (İstanbul) itibarıyla otomatik güncellendi (30/30 hisse, Claude kullanılmadan). "Ucuz/pahalı" etiketi güncel medyan F/K'ya (7.8x) göre yeniden hesaplandı.</span>
       <span id="commodityAutoText" style="font-size:11px;color:var(--ink-muted);">Emtia ve Bitcoin GitHub Actions ile 13.12 18:40 (İstanbul) itibarıyla otomatik güncellendi (Ons Altın, Gümüş, Gram Altın, Brent Petrol, Bitcoin, Claude kullanılmadan).</span>
-      <span id="newsAutoText" style="font-size:11px;color:var(--ink-muted);">Haberler ve KAP bildirimleri GitHub Actions ile 13.12 10:13 (İstanbul) itibarıyla otomatik güncellendi (AA Ekonomi (30 haber), KAP (21 bildirim); 0/30 hisseye özel haber eşleşti; Claude kullanılmadan, özet/yorum içermez, ham başlık ve linklerdir).</span>
+      <span id="newsAutoText" style="font-size:11px;color:var(--ink-muted);">Haberler ve KAP bildirimleri GitHub Actions ile 14.12 03:22 (İstanbul) itibarıyla otomatik güncellendi (AA Ekonomi (30 haber), KAP (21 bildirim); 1/30 hisseye özel haber eşleşti; Claude kullanılmadan, özet/yorum içermez, ham başlık ve linklerdir).</span>
     </div>
     <nav class="tabs" role="tablist" aria-label="Bölümler">
       <button role="tab" aria-selected="true" data-tab="bist"><span class="ic">📈</span>BIST 30</button>
@@ -655,7 +655,7 @@
     {t:"SISE", n:"Şişecam", sector:"Sanayi, Metal & Madencilik", p:29.38, chg:-2.78, pe:8.8, pb:0.3, val:"notr", trend:"dususte", div:null, divCount5y:5, news:[]},
     {t:"TAVHL", n:"TAV Havalimanları", sector:"Ulaştırma", p:291.25, chg:3.10, pe:11.6, pb:1.1, val:"pahali", trend:"notr", div:1.31, divCount5y:1, news:[]},
     {t:"TCELL", n:"Turkcell", sector:"Telekomünikasyon", p:77.85, chg:-1.33, pe:7.8, pb:0.5, val:"notr", trend:"dususte", div:4.91, divCount5y:5, news:[{title:"Turkcell'e CDP'den çifte A notu", url:"https://www.aa.com.tr/tr/ekonomi/turkcelle-cdpden-cifte-a-notu/4145534", src:"Anadolu Ajansı", date:"02 Aralık 2026"}]},
-    {t:"THYAO", n:"Türk Hava Yolları", sector:"Ulaştırma", p:334.00, chg:6.37, pe:3.2, pb:0.4, val:"ucuz", trend:"notr", div:0.00, divCount5y:2, news:[{title:"TMOK ile THY arasında sponsorluk anlaşması yapıldı", url:"https://www.aa.com.tr/tr/ekonomi/tmok-ile-thy-arasinda-sponsorluk-anlasmasi-yapildi/4108899", src:"Anadolu Ajansı", date:"02 Kasım 2026"}]},
+    {t:"THYAO", n:"Türk Hava Yolları", sector:"Ulaştırma", p:334.00, chg:6.37, pe:3.2, pb:0.4, val:"ucuz", trend:"notr", div:0.00, divCount5y:2, news:[{title:"THY Yönetim Kurulu Başkanı Şeker, LexTalks'a katıldı", url:"https://www.aa.com.tr/tr/ekonomi/thy-yonetim-kurulu-baskani-seker-lextalksa-katildi/4157678", src:"Anadolu Ajansı", date:"13 Aralık 2026"}]},
     {t:"TOASO", n:"Tofaş", sector:"Otomotiv", p:272.25, chg:-1.36, pe:7.8, pb:1.9, val:"notr", trend:"yukselis", div:6.89, divCount5y:5, news:[]},
     {t:"TRALT", n:"Türk Altın İşletmeleri", sector:"Sanayi, Metal & Madencilik", p:35.82, chg:-0.78, pe:24.6, pb:2.1, val:"pahali", trend:"notr", div:1.14, divCount5y:2, news:[]},
     {t:"TTKOM", n:"Türk Telekom", sector:"Telekomünikasyon", p:40.86, chg:-2.25, pe:5.4, pb:0.5, val:"ucuz", trend:"dususte", div:0.00, news:[{title:"Türk Telekom'dan spor yayıncılığında yeni yatırım mesajı", url:"https://www.aa.com.tr/tr/ekonomi/turk-telekomdan-spor-yayinciliginda-yeni-yatirim-mesaji/4132090", src:"Anadolu Ajansı", date:"20 Kasım 2026"}]},
@@ -758,14 +758,14 @@
   }));
 
   var kap = [
-    {c:"KAP", t:"Merko Gida", d:"11 Aralık'ta pay başına 0,79 TL fiyattan 200.000 adet payı geri aldı. Geri alınan payların nominal değeri 6,7 milyon TL'ye ulaşırken sermayeye oranı %0,79 oldu.", when:"1 Gün Önce"},
-    {c:"KAP", t:"", d:"Kartonsan'ın 11 Aralık 2026 tarihinde gerçekleştirilen Olağanüstü Genel Kurul'unda Yönetim Kurulu 5 üyeden oluşacak şekilde yeniden yapılandırıldı. Bağımsız Yönetim Kurulu Üyesi Recep Bildik aynı tarihte görevinden istifa etti.", when:"1 Gün Önce"},
-    {c:"KAP", t:"Ekim Turizm", d:"11 Aralık 2026'da ortalama 13,45 TL fiyattan 250.000 adet payı geri aldı.", when:"1 Gün Önce"},
-    {c:"KAP", t:"Altınay Savunma", d:"halka arzdan elde ettiği 1,07 milyar TL net fonun tamamını 4 Aralık 2026 itibarıyla kullandı. En büyük pay %47,79 ile 513,26 milyon TL olarak yeni tesis ve üretim teknolojileri yatırımlarına ayrıldı.", when:"1 Gün Önce"},
-    {c:"KAP", t:"Gentaş Dekoratif Yüzeyler", d:"11 Aralık 2026'da 2,55 TL – 2,58 TL fiyat aralığından 485.655 adet payı geri aldı.", when:"1 Gün Önce"},
-    {c:"KAP", t:"Metgün Enerji", d:"11 Aralık 2026'da 19,58 TL – 19,80 TL fiyat aralığından 464.334 adet payı geri aldı.", when:"1 Gün Önce"},
-    {c:"KAP", t:"KCAER bağlı ortaklığı Kocaer Enerji", d:"Aydın'daki jeotermal santral projesine ilişkin mahkeme kararına karşı temyiz başvurusunda bulunduğunu ve yatırımların planlandığı gibi sürdüğünü açıkladı.", when:"1 Gün Önce"},
-    {c:"KAP", t:"Kalyon Güneş", d:"11 Aralık'ta ortalama 45,29 TL fiyattan 100.000 TL nominal değerli KLYPV payı geri aldı. Şirketin sahip olduğu payların toplam nominal değeri 5,98 milyon TL'ye, sermayeye oranı %1,30'a ulaştı.", when:"1 Gün Önce"}
+    {c:"KAP", t:"Merko Gida", d:"11 Aralık'ta pay başına 0,79 TL fiyattan 200.000 adet payı geri aldı. Geri alınan payların nominal değeri 6,7 milyon TL'ye ulaşırken sermayeye oranı %0,79 oldu.", when:"2 Gün Önce"},
+    {c:"KAP", t:"", d:"Kartonsan'ın 11 Aralık 2026 tarihinde gerçekleştirilen Olağanüstü Genel Kurul'unda Yönetim Kurulu 5 üyeden oluşacak şekilde yeniden yapılandırıldı. Bağımsız Yönetim Kurulu Üyesi Recep Bildik aynı tarihte görevinden istifa etti.", when:"2 Gün Önce"},
+    {c:"KAP", t:"Ekim Turizm", d:"11 Aralık 2026'da ortalama 13,45 TL fiyattan 250.000 adet payı geri aldı.", when:"2 Gün Önce"},
+    {c:"KAP", t:"Altınay Savunma", d:"halka arzdan elde ettiği 1,07 milyar TL net fonun tamamını 4 Aralık 2026 itibarıyla kullandı. En büyük pay %47,79 ile 513,26 milyon TL olarak yeni tesis ve üretim teknolojileri yatırımlarına ayrıldı.", when:"2 Gün Önce"},
+    {c:"KAP", t:"Gentaş Dekoratif Yüzeyler", d:"11 Aralık 2026'da 2,55 TL – 2,58 TL fiyat aralığından 485.655 adet payı geri aldı.", when:"2 Gün Önce"},
+    {c:"KAP", t:"Metgün Enerji", d:"11 Aralık 2026'da 19,58 TL – 19,80 TL fiyat aralığından 464.334 adet payı geri aldı.", when:"2 Gün Önce"},
+    {c:"KAP", t:"KCAER bağlı ortaklığı Kocaer Enerji", d:"Aydın'daki jeotermal santral projesine ilişkin mahkeme kararına karşı temyiz başvurusunda bulunduğunu ve yatırımların planlandığı gibi sürdüğünü açıkladı.", when:"2 Gün Önce"},
+    {c:"KAP", t:"Kalyon Güneş", d:"11 Aralık'ta ortalama 45,29 TL fiyattan 100.000 TL nominal değerli KLYPV payı geri aldı. Şirketin sahip olduğu payların toplam nominal değeri 5,98 milyon TL'ye, sermayeye oranı %1,30'a ulaştı.", when:"2 Gün Önce"}
   
   ];
 
