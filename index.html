@@ -403,7 +403,7 @@
     <div class="auto-status" style="margin-top:4px;display:flex;flex-direction:column;gap:2px;">
       <span id="priceAutoText" style="font-size:11px;color:var(--ink-muted);">BIST fiyatları GitHub Actions ile 23:37 (İstanbul) itibarıyla otomatik güncellendi (30/30 hisse, Claude kullanılmadan). F/K, haberler, KAP ve diğer alanlar son Claude taramasındaki gibidir.</span>
       <span id="fundAutoText" style="font-size:11px;color:var(--ink-muted);">F/K, PD/DD, temettü verimi ve teknik trend GitHub Actions ile 22.12 23:59 (İstanbul) itibarıyla otomatik güncellendi (30/30 hisse, Claude kullanılmadan). "Ucuz/pahalı" etiketi güncel medyan F/K'ya (8.3x) göre yeniden hesaplandı.</span>
-      <span id="commodityAutoText" style="font-size:11px;color:var(--ink-muted);">Emtia ve Bitcoin GitHub Actions ile 22.12 23:15 (İstanbul) itibarıyla otomatik güncellendi (Ons Altın, Gümüş, Gram Altın, Brent Petrol, Bitcoin, Claude kullanılmadan).</span>
+      <span id="commodityAutoText" style="font-size:11px;color:var(--ink-muted);">Emtia ve Bitcoin GitHub Actions ile 23.12 04:58 (İstanbul) itibarıyla otomatik güncellendi (Ons Altın, Gümüş, Gram Altın, Brent Petrol, Bitcoin, Claude kullanılmadan).</span>
       <span id="newsAutoText" style="font-size:11px;color:var(--ink-muted);">Haberler ve KAP bildirimleri GitHub Actions ile 23.12 03:55 (İstanbul) itibarıyla otomatik güncellendi (AA Ekonomi (30 haber); 1/30 hisseye özel haber eşleşti; Claude kullanılmadan, özet/yorum içermez, ham başlık ve linklerdir). Alınamayan: KAP (bos liste).</span>
     </div>
     <nav class="tabs" role="tablist" aria-label="Bölümler">
@@ -770,10 +770,10 @@
   ];
 
   var commodities = [
-    {lbl:"Gram Altın", price:"5.944,04 TL", chg:0.32, trend:"yukselis", note:"Ons altın (gold-api.com) × USD/TRY (open.er-api.com) ile 22.12 23:15 (İstanbul) itibarıyla hesaplandı, önceki otomatik güncellemeye göre %0,32 yükseldi."},
-    {lbl:"Ons Altın", price:"$3.592,03", chg:0.32, trend:"yukselis", note:"gold-api.com üzerinden 22.12 23:15 (İstanbul) itibarıyla otomatik çekildi, önceki otomatik güncellemeye göre %0,32 yükseldi."},
-    {lbl:"Gümüş (Ons)", price:"$41,26", chg:0.97, trend:"yukselis", note:"gold-api.com üzerinden 22.12 23:15 (İstanbul) itibarıyla otomatik çekildi, önceki otomatik güncellemeye göre %0,97 yükseldi."},
-    {lbl:"Brent Petrol", price:"$91,30", chg:3.06, trend:"yukselis", note:"Yahoo Finance (BZ=F, Brent Crude Oil futures) üzerinden 22.12 23:15 (İstanbul) itibarıyla otomatik çekildi, önceki kapanışa göre %3,06 yükseldi."}
+    {lbl:"Gram Altın", price:"5.959,39 TL", chg:0.26, trend:"yukselis", note:"Ons altın (gold-api.com) × USD/TRY (open.er-api.com) ile 23.12 04:58 (İstanbul) itibarıyla hesaplandı, önceki otomatik güncellemeye göre %0,26 yükseldi."},
+    {lbl:"Ons Altın", price:"$3.600,30", chg:0.23, trend:"yukselis", note:"gold-api.com üzerinden 23.12 04:58 (İstanbul) itibarıyla otomatik çekildi, önceki otomatik güncellemeye göre %0,23 yükseldi."},
+    {lbl:"Gümüş (Ons)", price:"$41,54", chg:0.68, trend:"yukselis", note:"gold-api.com üzerinden 23.12 04:58 (İstanbul) itibarıyla otomatik çekildi, önceki otomatik güncellemeye göre %0,68 yükseldi."},
+    {lbl:"Brent Petrol", price:"$90,96", chg:-0.42, trend:"dususte", note:"Yahoo Finance (BZ=F, Brent Crude Oil futures) üzerinden 23.12 04:58 (İstanbul) itibarıyla otomatik çekildi, önceki kapanışa göre %0,42 geriledi."}
   ];
   var commodityNews = [
     {title:"Emtia piyasalarında Fed etkisi! Altın ve gümüşü yükseltti", url:"https://www.borsaningundemi.com/haber/emtia-piyasalarinda-fed-etkisi-altin-ve-gumusu-yukseltti-1908889", src:"BorsaninGündemi.com", date:"Eylül 2026"},
@@ -781,9 +781,9 @@
   ];
 
   var btcTiles = [
-    {lbl:"Bitcoin (USD)", price:"$45.464", chg:1.55, trend:"yukselis", note:"CoinGecko üzerinden 22.12 23:15 (İstanbul) itibarıyla otomatik çekildi (USD)."},
-    {lbl:"Bitcoin (TRY)", price:"₺2.339.696", chg:1.55, trend:"yukselis", note:"CoinGecko üzerinden 22.12 23:15 (İstanbul) itibarıyla otomatik çekildi (TRY)."},
-    {lbl:"7 Günlük Değişim", price:"%0,11", chg:0.11, trend:"yukselis", note:"CoinGecko üzerinden 22.12 23:15 (İstanbul) itibarıyla otomatik çekildi (7 günlük değişim)."}
+    {lbl:"Bitcoin (USD)", price:"$47.135", chg:4.85, trend:"yukselis", note:"CoinGecko üzerinden 23.12 04:58 (İstanbul) itibarıyla otomatik çekildi (USD)."},
+    {lbl:"Bitcoin (TRY)", price:"₺2.426.908", chg:4.85, trend:"yukselis", note:"CoinGecko üzerinden 23.12 04:58 (İstanbul) itibarıyla otomatik çekildi (TRY)."},
+    {lbl:"7 Günlük Değişim", price:"%6,15", chg:6.15, trend:"yukselis", note:"CoinGecko üzerinden 23.12 04:58 (İstanbul) itibarıyla otomatik çekildi (7 günlük değişim)."}
   ];
   var btcNews = [
     {title:"Bitcoin bugün ne kadar? Kripto piyasasında yükseliş hızlandı", url:"https://www.gazetekritik.com/ekonomi/bitcoin-bugun-ne-kadar-kripto-piyasasinda-yukselis-hizlandi/414711", src:"GazeteKritik", date:"18 Eylül 2026"},
